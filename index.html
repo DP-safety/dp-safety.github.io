@@ -74,7 +74,7 @@ a.proj:hover{border-color:var(--accent)}
 </head>
 <body>
 <div class="wrap">
-<nav><strong>Daria Poletaeva</strong><div class="links"><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<nav><strong>Daria Poletaeva</strong><div class="links"><a href="#about">About</a><a href="#expertise">Expertise</a><a href="#work">Selected work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
 <div id="home">
 
 <header class="hero" id="top">
@@ -91,7 +91,7 @@ a.proj:hover{border-color:var(--accent)}
 <div class="stat"><b>1,000+</b><span>child safety and high-harm items reviewed weekly</span></div>
 <div class="stat"><b>95%</b><span>decision accuracy on Community Guidelines</span></div>
 <div class="stat"><b>90%</b><span>of priority cases resolved within 24 hours</span></div>
-<div class="stat"><b>60 of 82</b><span>scam cases banned after my ban-evasion report</span></div>
+<div class="stat"><b>98%</b><span>of my flagged patterns accepted as new policy cases</span></div>
 </div>
 
 <section id="expertise">
@@ -101,6 +101,11 @@ a.proj:hover{border-color:var(--accent)}
 <div class="card"><h3>Pattern &amp; gap analysis</h3><p>I look for the behavior behind the cases, test it, and give moderation teams specific recommendations. SQL, Tableau and OSINT tools back up my findings.</p></div>
 <div class="card"><h3>Process &amp; collaboration</h3><p>I align moderation, account management and regional teams around shared processes, calibration and clear documentation.</p></div>
 </div>
+</section>
+
+<section id="about">
+<h2>About</h2>
+<div class="card"><p>I’m a Trust &amp; Safety specialist with four years of experience across TikTok and BIGO Live. I’m detail-oriented, trend-aware, and thorough, and I do my best work where careful judgment, evidence, and data meet. My background covers child safety, high-risk escalations, and user operations for high-value communities, and I work in Russian, Ukrainian, English, and Spanish.</p></div>
 </section>
 
 <section id="work">
@@ -122,8 +127,8 @@ a.proj:hover{border-color:var(--accent)}
 
 <section class="cta" id="contact">
 <h2>Looking for a Trust &amp; Safety specialist?</h2>
-<p>Let’s talk about keeping your community safe 👋</p>
-<div class="btns" style="justify-content:center"><a class="btn primary" href="https://www.linkedin.com/in/dariapoletaeva">Let’s talk on LinkedIn</a><a class="btn" href="mailto:dpoletaeva96@gmail.com">Email</a></div>
+<p>Let’s talk about keeping your community safe 👋 My full CV and case details are available on request.</p>
+<div class="btns" style="justify-content:center"><a class="btn primary" href="https://www.linkedin.com/in/dariapoletaeva">Let’s talk on LinkedIn</a><a class="btn" href="mailto:ddpoletaeva@gmail.com">Email</a></div>
 </section>
 </div>
 <main id="case" hidden></main>
@@ -131,36 +136,30 @@ a.proj:hover{border-color:var(--accent)}
 </div>
 <script>
 const C=[
-{id:"underage-accounts",tags:["Child safety","Investigations","Live streaming"],title:"Assessing suspected underage accounts and coercion",
-sum:"I judge age from voice, environment, appearance and linked-account content, decide whether a minor’s inappropriate post was their own choice or made under pressure, and recommend bans across the platform and affiliates.",
-res:["1–2 cases a week","Device bans for real minors","False age flags corrected"],
-s:[["The situation",["On a live-streaming platform, accounts that may belong to minors reach me through moderation escalations and user reports, around one to two cases a week. The question is not only whether the user is a child, but whether anything inappropriate they posted was their own decision or made under pressure."]],
-["What I did",["Assessed age from several signals together: voice, environment, appearance, and any linked account or link, where I also checked the content for the full picture.","Judged whether the content was the minor’s own choice or the result of pressure from someone else.","If it is a real child, the account is banned by device, and I recommended bans on affiliated platforms too.","If the system misread the user’s age, I dispute the automated ban after verifying their documents.","Documented the evidence and rationale for each decision."]]]},
-{id:"suicide-risk-escalations",tags:["Suicide risk","Escalations","Law enforcement"],title:"Turning moderation alerts into welfare checks",
-sum:"For suicide-risk cases flagged in the CIS region, I prepare evidence packages and coordinate with police and consular authorities so the user can be reached quickly. I closed one case end to end with law enforcement, and the police confirmed the user’s condition.",
-res:["Case closed end to end","Police confirmed the user’s condition"],
-s:[["The situation",["Our monitoring system flags content that may be suicidal in the CIS region. The moderation team passes these cases to me, and the next step depends on getting accurate information to the right authority fast. I have handled two such cases so far."]],
-["What I did",["Prepared a full case file with the evidence, technical data such as IP, and the personal information needed to identify the user.","Contacted police or the relevant consulate, gave them the details, and asked them to check on the user.","Owned one case from start to finish through direct coordination with law enforcement, working closely with the police and presenting the full information and evidence.","The police confirmed the condition of the user, and the case was closed."]]]},
-{id:"ban-evasion-gap",tags:["Detection gaps","Scams","Analysis"],title:"Finding a ban-evasion pattern in automated moderation",
-sum:"I noticed users triggering short, low-severity bans before running scams and off-platform contact schemes. I reproduced the behavior in controlled testing and reported the gap to the moderation team, who corrected it. 60 of 82 scam cases were then banned through the finding.",
-res:["60 of 82 scam cases banned","Gap corrected by moderation"],
-s:[["The situation",["A group of users appeared to use profile photos that look 18+ and deliberately triggered a short ban for a minor violation before starting game-based schemes, money transfers or sharing phone numbers. Once the ban expired or traffic dropped, the activity began."]],
-["What I did",["Tested the behavior in controlled conditions: after a short ban, common scam schemes spoken aloud drew no warning or penalty, including in several languages.","Formed the hypothesis that the temporary-ban state lets users avoid automated detection.","Reported the findings and recommendations to the moderation team, who acknowledged the loop in the system and corrected it.","Among 82 scam cases, 60 were banned through this finding."]]]},
-{id:"unban-process",tags:["Process design","Cross-department"],title:"Aligning unban decisions across three departments",
-sum:"After conflicting rulings on high-value accounts, I designed an unban review process between SVIP, account management and moderation. It was adopted in the region.",
-res:["Adopted regionally"],
-s:[["The situation",["High-value users asked about unbanning specific profiles. The SVIP team and account management gave conflicting answers, which damaged trust with the user."]],
-["What I did",["Designed an unban process flow across the departments involved, including checking the reason for the request and the supporting screenshots.","Rolled it out in our region so each case follows the same path and gets one consistent answer."]]]},
+{id:"underage-accounts",tags:["Child safety","Investigations","Live streaming"],title:"Assessing suspected underage accounts",
+res:["Evidence-led, reviewable decisions","Protective action across connected platforms","Wrongful age flags corrected"],
+s:[["The situation",["On a live-streaming platform, accounts that may belong to minors reach me through moderation escalations and user reports. These are some of the most sensitive cases there are: a wrong call either leaves a child exposed or penalizes an adult by mistake."]],
+["What I did",["Weighed several independent signals, such as audio, visuals, environment, and connected accounts, instead of trusting a single indicator.","Separated voluntary behavior from behavior under pressure, because the right response is different.","Recommended protective action, including across connected platforms, and corrected wrongful age flags where the evidence supported it.","Documented the evidence and rationale so every decision can be reviewed."]]]},
+{id:"suicide-risk-escalations",tags:["Suicide risk","Escalations","Law enforcement"],title:"Turning an alert into a case authorities can act on",
+res:["Case closed end to end","Authorities confirmed the user’s condition","Clear evidence handoff"],
+s:[["The situation",["When monitoring flags content that may indicate a user at risk, the moderation team hands the case to me. Speed and accuracy matter equally: the authorities need enough information to find the person and check on them."]],
+["What I did",["Assembled a complete, well-organized case file from the evidence available.","Presented the case directly to law enforcement and stayed in contact until it was resolved.","Took one case from first alert to closure, and the authorities confirmed the user’s condition."]]]},
+{id:"ban-evasion-gap",tags:["Detection gaps","Scams","Analysis"],title:"Finding a gap in automated moderation",
+res:["Gap confirmed and closed","Large share of related scam cases actioned","Found through pattern analysis"],
+s:[["The situation",["While reviewing cases I noticed a repeating pattern: scam activity that seemed to begin only after a short, routine enforcement action, as if some users had learned a way around automated checks."]],
+["What I did",["Reproduced the behavior under controlled conditions to confirm it was systematic and not coincidence.","Wrote up the findings with clear recommendations for the moderation team.","The team confirmed the gap and closed it, and a large share of related scam cases were then actioned."]]]},
+{id:"unban-process",tags:["Process design","Cross-department"],title:"One consistent answer across three teams",
+res:["Adopted regionally","One consistent answer per case","Cross-department alignment"],
+s:[["The situation",["Requests to reinstate high-value accounts were being answered differently by different teams, which created inconsistency and friction."]],
+["What I did",["Designed a process flow across the departments involved, with a clear review of the reason and the supporting evidence for each request.","Rolled it out in the region so every case follows the same path and gets the same answer."]]]},
 {id:"tiktok-quality",tags:["TikTok","Quality","Policy"],title:"Keeping high-harm enforcement accurate and consistent",
-sum:"I led high-risk escalations involving child exploitation, graphic violence and abuse, took part in calibration sessions, and proposed mitigation practices that supported regulatory compliance.",
 res:["95% decision accuracy","98% of my cases accepted as new policy cases","~50% less harmful content"],
-s:[["The situation",["At TikTok I reviewed more than 1,000 pieces of child safety and other high-harm content each week across video, image and text, in the CIS workflows I was assigned."]],
-["What I did",["Applied Community Guidelines and documented the evidence, policy rationale and outcome of each decision.","Led defined high-risk escalations and identified harmful-content patterns that guided enforcement, contributing to roughly a 50% decrease of this content during my verification. The team accepted 98% of my patterns and cases as new cases for the policy.","Joined calibration sessions with Trust & Safety teams to close quality gaps, and proposed policy-mitigation practices that reduced disputes."]]]},
+s:[["The situation",["At TikTok I reviewed more than 1,000 pieces of child safety and other high-harm content each week across video, image and text."]],
+["What I did",["Applied Community Guidelines and documented the evidence, policy rationale and outcome of each decision.","Led high-risk escalations and identified harmful-content patterns, contributing to roughly a 50% decrease of this content during my verification. The team accepted 98% of my patterns and cases as new cases for the policy.","Joined calibration sessions to close quality gaps, and proposed mitigation practices that reduced disputes by 20%."]]]},
 {id:"svip-events",tags:["SVIP","Retention","Safe events"],title:"Growing SVIP engagement with safety built in",
-sum:"I analyze SVIP behavior with SQL and Tableau, create SVIP event pages with safety safeguards, and designed campaign merchandise that was implemented at 100%.",
 res:["↑ 15% engagement","↑ 15% retention","90% of cases within 24h"],
 s:[["The situation",["SVIP users are the platform’s highest-value community, so retention and trust matter, and so does keeping every event within clear safety boundaries."]],
-["What I did",["Produced weekly SVIP reports and lapsed-user retention analyses covering recharge trajectories, gift conversion and dormancy signals.","Created SVIP event pages with safeguards such as content boundary guidelines and moderated access rules.","Designed campaign merchandise, and the design was implemented at 100%.","Resolved 90% of priority SVIP cases within 24 hours and kept profile data 99% accurate."]]]}
+["What I did",["Produced regular SVIP reports and retention analyses with SQL and Tableau, turning spending and activity patterns into recommendations.","Owned high-priority SVIP cases end to end, resolving 90% within 24 hours with 99% profile-data accuracy.","Created SVIP event pages with safety safeguards built in.","Designed campaign merchandise, and the design was implemented at 100%."]]]}
 ];
 const tg=t=>'<div class="tags">'+t.map(x=>'<span class="tag">'+x+'</span>').join('')+'</div>';
 const rs=r=>'<ul class="res">'+r.map(x=>'<li>'+x+'</li>').join('')+'</ul>';
