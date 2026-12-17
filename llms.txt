@@ -1,0 +1,27 @@
+# Daria Poletaeva
+
+> Trust & Safety specialist based in Moscow, with four years of experience across TikTok and BIGO Live. Focus areas: child safety investigations, high-risk escalations, and detection-gap analysis. Open to relocation and remote roles.
+
+## About
+- Detail-oriented, trend-aware, and thorough.
+- Works in Russian (native), Ukrainian (C2), English (C1), and Spanish (B2).
+- Tools: SQL, Tableau, Python (basic), OSINT tools.
+
+## Selected work
+- Assessing suspected underage accounts on a live-streaming platform with evidence-led, documented decisions.
+- Turning high-risk alerts into complete cases that law enforcement can act on.
+- Finding a gap in automated moderation, confirming it through controlled testing, and reporting it so it was corrected.
+- Designing a cross-department review process adopted across a region.
+- High-harm content enforcement at TikTok: 95% decision accuracy and patterns accepted as new policy cases.
+- SVIP user management, retention analysis, and events with safety built in at BIGO Live.
+
+## Experience
+- BIGO Live, Client Manager, User Management (SVIP), with Trust & Safety escalation responsibilities (2024 to present).
+- TikTok, Quality Analyst, Trust & Safety (2021 to 2023).
+
+## Links
+- [Portfolio](https://dariapoletaeva.com/)
+- [LinkedIn](https://www.linkedin.com/in/dariapoletaeva)
+
+## Note
+Case details and the full CV are available on request through the portfolio site.
